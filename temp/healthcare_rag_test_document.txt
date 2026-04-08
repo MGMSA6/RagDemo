@@ -1,0 +1,484 @@
+HEALTHCARE INDUSTRY TEST DOCUMENT FOR RAG PROJECT
+=================================================
+
+Document Title: Sunrise Health Network - Patient Services, Compliance, Billing, and Operations Handbook
+Document Version: 1.0
+Effective Date: January 15, 2026
+Review Cycle: Annual
+Document Owner: Clinical Operations and Compliance Office
+
+-------------------------------------------------------------------------------
+1. ORGANIZATION OVERVIEW
+-------------------------------------------------------------------------------
+Sunrise Health Network (SHN) is a mid-sized healthcare provider group operating
+12 outpatient clinics, 2 specialty centers, and 1 diagnostic laboratory across
+South India. The organization provides family medicine, cardiology, pediatrics,
+orthopedics, dermatology, endocrinology, telemedicine consultations, laboratory
+testing, and preventive health screening services.
+
+SHN supports both self-pay and insurance-based patients. The organization serves
+approximately 48,000 active patients annually and processes nearly 9,500
+consultations per month. Electronic health records are maintained in the
+MedSys EHR platform, while billing is processed through ClaimBridge Revenue Suite.
+
+Mission:
+To deliver affordable, safe, and timely patient-centered care through digital
+innovation, clinical excellence, and operational transparency.
+
+Core values:
+- Patient safety first
+- Data privacy and confidentiality
+- Clinical accuracy
+- Accessibility and affordability
+- Continuous improvement
+
+-------------------------------------------------------------------------------
+2. PATIENT REGISTRATION POLICY
+-------------------------------------------------------------------------------
+All new patients must complete a registration form before the first consultation.
+The required fields include:
+- Full legal name
+- Date of birth
+- Government-issued ID number
+- Mobile number
+- Emergency contact name and number
+- Address
+- Insurance provider details, if applicable
+- Known allergies
+- Current medications
+- Past medical history summary
+
+For minors below 18 years of age, a parent or legal guardian must complete the
+consent and registration documentation.
+
+Returning patients must verify and update their demographic and insurance details
+at least once every 12 months.
+
+Standard patient registration turnaround time:
+- Walk-in patient: 10 to 15 minutes
+- Online pre-registered patient: 3 to 5 minutes
+
+If a patient fails to provide identity verification, the registration may proceed
+only after approval from the duty administrator and temporary profile tagging as
+"ID Pending Verification".
+
+-------------------------------------------------------------------------------
+3. APPOINTMENT SCHEDULING RULES
+-------------------------------------------------------------------------------
+Appointments may be booked through the mobile app, website, call center, or
+in-person front desk.
+
+Standard appointment slot durations:
+- General physician consultation: 20 minutes
+- Pediatric consultation: 20 minutes
+- Dermatology consultation: 15 minutes
+- Cardiology consultation: 30 minutes
+- Orthopedic consultation: 25 minutes
+- Telemedicine follow-up: 15 minutes
+
+Booking rules:
+- Patients may book up to 60 days in advance.
+- Same-day appointments depend on doctor availability.
+- One patient may hold a maximum of 3 active future appointments at a time.
+- A confirmation SMS is sent immediately after booking.
+- A reminder notification is sent 24 hours before the appointment.
+
+Rescheduling policy:
+- Appointments may be rescheduled up to 4 hours before the scheduled time.
+- More than 2 reschedules for the same visit require call center approval.
+
+Cancellation policy:
+- Free cancellation is allowed up to 6 hours before appointment time.
+- Late cancellation fee for specialist appointments: INR 300
+- Late cancellation fee for general consultations: INR 150
+- No-show patients may be flagged after 3 missed visits in a rolling 6-month period.
+
+-------------------------------------------------------------------------------
+4. TELEMEDICINE POLICY
+-------------------------------------------------------------------------------
+Telemedicine is available for follow-up consultations, medication review,
+lifestyle counselling, and selected non-emergency first assessments.
+
+Telemedicine is NOT permitted for:
+- Suspected heart attack
+- Stroke symptoms
+- Severe breathing difficulty
+- Active seizures
+- Major trauma
+- Uncontrolled bleeding
+
+Patients must join the video session at least 5 minutes before the scheduled
+time. If the patient is more than 10 minutes late, the physician may mark the
+session as missed.
+
+Telemedicine consultation fees:
+- General physician teleconsultation: INR 700
+- Specialist teleconsultation: INR 1,100
+- Nutrition counselling video session: INR 900
+
+E-prescriptions are issued only after clinician verification. Controlled
+substances and narcotic medications are not prescribed through telemedicine
+unless explicitly allowed by local regulations and internal compliance policy.
+
+All telemedicine sessions are encrypted in transit using TLS 1.3. Video calls are
+not recorded by default. Recording may occur only after documented patient
+consent and compliance approval.
+
+-------------------------------------------------------------------------------
+5. CLINICAL DOCUMENTATION STANDARDS
+-------------------------------------------------------------------------------
+Every consultation note must be completed in the EHR within 2 hours of the
+patient visit. Each clinical note should include:
+- Presenting complaint
+- History of present illness
+- Relevant medical history
+- Examination findings
+- Working diagnosis
+- Treatment plan
+- Prescribed medicines
+- Follow-up recommendation
+
+For high-risk patients, clinicians must additionally document:
+- Risk factors
+- Escalation plan
+- Monitoring instructions
+- Red flag advice shared with patient
+
+Critical lab values must be acknowledged by the responsible physician within
+30 minutes of result publication in the system.
+
+Amendments to finalized clinical notes:
+- Allowed within 7 calendar days
+- Must include reason for amendment
+- Original note must remain viewable in audit history
+
+-------------------------------------------------------------------------------
+6. LABORATORY SERVICES
+-------------------------------------------------------------------------------
+SHN operates a centralized diagnostic lab with sample collection available at
+all clinics between 7:00 AM and 1:00 PM Monday through Saturday.
+
+Common turnaround times:
+- Complete blood count (CBC): 6 hours
+- Fasting blood sugar: 4 hours
+- HbA1c: 24 hours
+- Lipid profile: 24 hours
+- Thyroid panel: 36 hours
+- Vitamin D: 48 hours
+- Urine routine examination: 8 hours
+
+Urgent processing surcharge:
+- INR 250 per eligible test panel
+
+Home sample collection rules:
+- Available within 12 km of participating clinics
+- Home collection fee: INR 180
+- Free home collection for invoices above INR 2,500
+
+Sample rejection conditions:
+- Missing patient label
+- Hemolyzed specimen
+- Insufficient sample quantity
+- Leaking transport tube
+- Expired collection kit usage
+
+-------------------------------------------------------------------------------
+7. PHARMACY AND PRESCRIPTION RULES
+-------------------------------------------------------------------------------
+Prescriptions issued by SHN physicians remain valid for 30 days for routine
+medications unless otherwise specified. Antibiotic prescriptions should usually
+be dispensed within 5 days of issue.
+
+Refill policy:
+- Chronic medication refill can be granted for up to 90 days only for stable
+  follow-up patients.
+- Refill without consultation is not allowed for controlled medicines.
+- Refill approval for long-term medications requires the last review visit to
+  be within the previous 6 months.
+
+Medication counselling must be documented for:
+- Anticoagulants
+- Insulin
+- Steroids
+- High-risk cardiac medicines
+
+-------------------------------------------------------------------------------
+8. INSURANCE AND CASHLESS CLAIM PROCESS
+-------------------------------------------------------------------------------
+Sunrise Health Network supports more than 22 insurance partners. Cashless
+authorization is available only at empanelled branches.
+
+Documents required for insurance processing:
+- Insurance card copy
+- Government ID proof
+- Doctor prescription or admission note
+- Prior authorization form if required by payer
+- Relevant diagnostic reports
+
+Pre-authorization target timelines:
+- Planned procedure: submit at least 48 hours in advance
+- Emergency admission: submit within 6 hours of admission
+
+Claim settlement timelines:
+- Clean claims are expected to be settled within 21 business days.
+- Denied claims may be appealed within 30 calendar days.
+- Corrected claims must be resubmitted within 15 calendar days from denial notice.
+
+Common denial reasons:
+- Incomplete documentation
+- Non-covered procedure
+- Policy expired
+- Waiting period not completed
+- Incorrect patient demographics
+- Duplicate claim submission
+
+-------------------------------------------------------------------------------
+9. BILLING POLICY
+-------------------------------------------------------------------------------
+Payment modes accepted:
+- UPI
+- Credit card
+- Debit card
+- Net banking
+- Cash
+- Approved insurance
+- Corporate credit arrangement
+
+Invoices are generated immediately after service completion unless insurance
+adjudication is pending.
+
+Refund policy:
+- Overpayment refund processing time: 7 to 10 business days
+- Refunds above INR 10,000 require finance manager approval
+- Refunds are made only to the original payment source whenever technically possible
+
+Package examples:
+1. Annual Preventive Checkup Basic: INR 3,499
+   Includes CBC, fasting sugar, lipid profile, liver function, kidney function,
+   ECG, and physician review.
+
+2. Diabetic Monitoring Package: INR 2,199
+   Includes fasting sugar, postprandial sugar, HbA1c, urine microalbumin,
+   foot screening, and dietician consultation.
+
+3. Cardiac Risk Screening Package: INR 4,299
+   Includes ECG, lipid profile, hs-CRP, physician review, and blood pressure assessment.
+
+Billing dispute window:
+Patients must report billing disputes within 15 calendar days from invoice date.
+
+-------------------------------------------------------------------------------
+10. DATA PRIVACY AND SECURITY
+-------------------------------------------------------------------------------
+Patient health information is classified as confidential and must be accessed
+strictly on a need-to-know basis.
+
+Security controls in use:
+- Role-based access control
+- Multi-factor authentication for administrative users
+- AES-256 encryption for data at rest
+- TLS 1.3 encryption for data in transit
+- Automatic session timeout after 15 minutes of inactivity
+- Daily audit log capture
+- Quarterly access review
+
+Retention policy:
+- Outpatient records: 8 years from last encounter
+- Inpatient records: 10 years from discharge date
+- Billing records: 8 years
+- Audit logs: 2 years
+- Recorded telemedicine sessions with consent: 1 year unless a legal hold applies
+
+Breach reporting policy:
+Any suspected data breach must be reported to the Information Security Officer
+within 1 hour of discovery. A preliminary incident review must begin within
+4 hours.
+
+Password rules:
+- Minimum 12 characters
+- At least one uppercase letter
+- At least one lowercase letter
+- At least one number
+- At least one special character
+- Password expiry every 90 days for privileged users
+
+-------------------------------------------------------------------------------
+11. PATIENT CONSENT REQUIREMENTS
+-------------------------------------------------------------------------------
+Consent is required for:
+- Surgical procedures
+- Invasive diagnostics
+- Sedation
+- Blood transfusion
+- Telemedicine recording
+- Participation in research studies
+- Sharing records with third parties other than the payer where applicable
+
+Consent may be written, digital, or biometric depending on workflow. Emergency
+treatment may proceed without standard written consent only when delay would
+create immediate risk to life and the decision is documented by the physician.
+
+-------------------------------------------------------------------------------
+12. DISCHARGE AND FOLLOW-UP POLICY
+-------------------------------------------------------------------------------
+Standard discharge summary turnaround time:
+- Outpatient day procedure: before patient leaves facility
+- Inpatient discharge summary: within 4 hours of discharge decision
+
+Discharge summary must include:
+- Final diagnosis
+- Procedure performed, if any
+- Medications on discharge
+- Warning signs
+- Follow-up date
+- Emergency contact guidance
+
+Follow-up timelines for selected cases:
+- Post-surgery review: within 7 days
+- Uncontrolled diabetes follow-up: within 14 days
+- Hypertension medication review: within 30 days
+- Pediatric fever reassessment: within 48 hours if symptoms persist
+
+-------------------------------------------------------------------------------
+13. SERVICE LEVEL AGREEMENTS
+-------------------------------------------------------------------------------
+Operational SLAs:
+- Average patient call center response time: under 45 seconds
+- Billing helpdesk email response time: within 1 business day
+- Insurance desk callback time: within 4 business hours
+- EHR critical incident acknowledgment: within 20 minutes
+- Priority 1 application outage resolution target: 4 hours
+- Priority 2 application outage resolution target: 8 business hours
+- Standard patient record copy request turnaround time: 3 business days
+
+-------------------------------------------------------------------------------
+14. VENDOR MANAGEMENT POLICY
+-------------------------------------------------------------------------------
+Third-party vendors with access to patient data must sign:
+- Data Processing Agreement
+- Confidentiality Agreement
+- Information Security Addendum
+
+Vendor onboarding checklist:
+- Security questionnaire completed
+- Legal review completed
+- Background screening completed where applicable
+- Access approval by business owner
+- Least-privilege access assigned
+- Non-production access for testing by default
+
+Contract terms:
+- Standard contract term: 12 months
+- Renewal notice window: 45 days before expiry
+- Termination for convenience notice period: 30 days written notice
+- Security incident notification by vendor: within 12 hours of discovery
+
+-------------------------------------------------------------------------------
+15. QUALITY METRICS
+-------------------------------------------------------------------------------
+Key monthly operational metrics tracked by SHN:
+- Patient no-show rate target: below 8%
+- Claim denial rate target: below 5%
+- Average outpatient wait time target: below 18 minutes
+- Telemedicine completion rate target: above 92%
+- Lab sample rejection rate target: below 1.5%
+- Patient satisfaction score target: above 4.4 out of 5
+- Revenue collection efficiency target: above 96%
+
+Root cause review is mandatory if any KPI misses target for 2 consecutive months.
+
+-------------------------------------------------------------------------------
+16. SAMPLE PATIENT SCENARIOS
+-------------------------------------------------------------------------------
+Scenario A:
+A 56-year-old male patient with hypertension books a cardiology consultation.
+The standard appointment duration is 30 minutes. He cancels 2 hours before the
+appointment. Since it is a late cancellation for a specialist visit, the fee is
+INR 300.
+
+Scenario B:
+A diabetic patient requests a medication refill for chronic treatment. The last
+review visit was 8 months ago. Refill approval should not be granted because
+long-term medication refill requires a review within the previous 6 months.
+
+Scenario C:
+A patient requests a refund of INR 14,500 after duplicate payment. The refund is
+allowed, but it requires finance manager approval because the amount exceeds
+INR 10,000.
+
+Scenario D:
+A telemedicine patient reports chest pain and severe breathlessness. The case is
+not suitable for telemedicine and must be escalated to emergency care immediately.
+
+Scenario E:
+A lab specimen arrives without a patient label. The sample must be rejected under
+sample rejection criteria.
+
+-------------------------------------------------------------------------------
+17. FREQUENTLY ASKED QUESTIONS
+-------------------------------------------------------------------------------
+Q1. How long are outpatient records retained?
+A. Outpatient records are retained for 8 years from the last encounter.
+
+Q2. What is the notice period for vendor contract termination for convenience?
+A. The standard notice period is 30 days written notice.
+
+Q3. How soon must a data breach be reported internally?
+A. Within 1 hour of discovery.
+
+Q4. What is the refund processing time for overpayments?
+A. Usually 7 to 10 business days.
+
+Q5. What is the appeal window for denied insurance claims?
+A. Appeals may be submitted within 30 calendar days.
+
+Q6. How many future appointments can a patient hold at one time?
+A. A maximum of 3 active future appointments.
+
+Q7. What encryption standard is used for data at rest?
+A. AES-256.
+
+Q8. Are telemedicine sessions recorded by default?
+A. No. They are not recorded by default.
+
+-------------------------------------------------------------------------------
+18. TEST QUERIES FOR RAG EVALUATION
+-------------------------------------------------------------------------------
+1. What is the termination notice period for vendors?
+2. How long are outpatient records kept?
+3. What is the specialist late cancellation fee?
+4. Which cases are not allowed in telemedicine?
+5. How fast must a data breach be reported?
+6. What is the refund approval threshold amount?
+7. How long does clean claim settlement take?
+8. What is the cardiology appointment duration?
+9. What is the home sample collection fee?
+10. When must critical lab values be acknowledged?
+11. How many future appointments can a patient book?
+12. What is the password expiry period for privileged users?
+13. What is the denial appeal timeline?
+14. What is the telemedicine general physician fee?
+15. What is the target patient no-show rate?
+
+-------------------------------------------------------------------------------
+19. SUMMARY OF IMPORTANT NUMBERS
+-------------------------------------------------------------------------------
+- Registration update frequency: every 12 months
+- Book ahead window: 60 days
+- Free cancellation window: 6 hours
+- Reschedule limit before approval: 2 times
+- Telemedicine patient late threshold: 10 minutes
+- Clinical note completion: within 2 hours
+- Critical lab acknowledgment: within 30 minutes
+- Planned procedure pre-auth: 48 hours in advance
+- Emergency admission pre-auth: within 6 hours
+- Denied claim appeal window: 30 days
+- Corrected claim resubmission: 15 days
+- Refund timeline: 7 to 10 business days
+- Breach reporting: within 1 hour
+- Session timeout: 15 minutes
+- Vendor renewal notice: 45 days before expiry
+- Vendor termination notice: 30 days
+- Security incident notification by vendor: within 12 hours
+
+End of document.
